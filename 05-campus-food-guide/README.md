@@ -1,4 +1,4 @@
-# Campus Food Guide
+# Campus Food Guide (Abdullah-Mani-Rahman)
 
 A mobile app to discover and review restaurants near campus. Built with a **Python/Flask** backend and an **Android (Java)** or **iOS (Swift)** frontend.
 
