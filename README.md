@@ -90,3 +90,12 @@ They cover API endpoints, mobile UI, data validation, and integration.
 - **SE:** continuous assessment (daily checkpoints) + final presentation
 - **CS:** continuous assessment (daily checkpoints) + final audit report + presentation
 - **Collaboration bonus:** joint hardening session (Thursday) + joint presentation (Friday)
+
+## Team members
+
+| Name | 
+|--------|
+| Shengkang Duan|
+| Poorna Sai Kishore Marisetti |
+| NIRANJANA  Pooja Sri KUPPUSWAMY |
+| Prachin TULADHAR |
