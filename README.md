@@ -1,4 +1,4 @@
-# Challenge Week — EPITA International Programs (2025f)
+# Challenge Week — EPITA International Programs (2025f- Abdullah-Mani-Rahman)
 
 Intensive development week. Mixed **SE + CS** teams work on the same bootstrap projects:
 - **SE students** build features (API endpoints + mobile app)
